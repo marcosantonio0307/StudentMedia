@@ -46,4 +46,4 @@ app.MapRazorComponents<App>()
     .AddInteractiveServerRenderMode();
     // .RequireAuthorization();
 
-app.Run();
+app.Execute();
